@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Logs
+*.log
+crawl.log
+
+# Generated pipeline outputs
+data/failed_dates.txt
+data/*.parquet
+data/chart_*.png
+data/api_sample.json
+
+# Jupyter
+.ipynb_checkpoints/
